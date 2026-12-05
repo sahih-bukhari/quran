@@ -1,0 +1,8 @@
+{
+  "appId": "com.dostkhoda.app",
+  "appName": "دوستی خدا",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
